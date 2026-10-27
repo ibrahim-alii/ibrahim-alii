@@ -1,4 +1,4 @@
-## hey, i'm ibrahim! 🇵🇰
+<h2>hey, i'm ibrahim! <img src="https://flagcdn.com/w40/pk.png" width="25" alt="Pakistan flag"></h2>
 
 computer engineering student interested in **ai/ml**, **inference**, and **embedded systems**. 
 
