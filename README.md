@@ -22,7 +22,7 @@ computer engineering student interested in **ai/ml**, **inference**, and **embed
 
 <td width="50%" valign="top">
 
-<b><a href="https://github.com/ibrahim-alii/flashAttention-2">FlashAttention-2 CUDA kernel</a> <small>— in progress</small></b><br>
+<b><a href="https://github.com/ibrahim-alii/flashAttention-2">FlashAttention-2 CUDA kernel</a> </b><br>
 <sub><i>CUDA C++ · FP16 · CMake · Nsight Compute · Nsight Systems</i></sub>
 
 <p>implementing FlashAttention-2 from scratch in CUDA for efficient scaled dot-product attention.</p>
